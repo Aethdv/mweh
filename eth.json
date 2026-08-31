@@ -2,8 +2,8 @@
   "name": "aethdv",
   "type": "dark",
   "colors": {
-    "editor.foreground": "oklch(83% 0.014 70)",
-    "editor.background": "oklch(16.5% 0.010 70)"
+    "editor.foreground": "#cdc6be",
+    "editor.background": "#110e0a"
   },
   "tokenColors": [
     {
@@ -11,7 +11,7 @@
         "comment"
       ],
       "settings": {
-        "foreground": "oklch(57% 0.016 68)",
+        "foreground": "#7e766e",
         "fontStyle": "italic"
       }
     },
@@ -23,7 +23,7 @@
         "comment.line.documentation"
       ],
       "settings": {
-        "foreground": "oklch(64% 0.012 70)"
+        "foreground": "#918b84"
       }
     },
     {
@@ -31,7 +31,7 @@
         "string"
       ],
       "settings": {
-        "foreground": "oklch(75% 0.112 65)"
+        "foreground": "#df9f5e"
       }
     },
     {
@@ -39,7 +39,7 @@
         "string.regexp"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.104 37)"
+        "foreground": "#e4937c"
       }
     },
     {
@@ -47,7 +47,7 @@
         "string.special"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.052 176)"
+        "foreground": "#88b6a9"
       }
     },
     {
@@ -55,7 +55,7 @@
         "string.special.symbol"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.101 29)"
+        "foreground": "#e39286"
       }
     },
     {
@@ -64,7 +64,7 @@
         "string.escape"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.104 37)"
+        "foreground": "#e4937c"
       }
     },
     {
@@ -72,7 +72,7 @@
         "constant"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.103 50)"
+        "foreground": "#df976f"
       }
     },
     {
@@ -80,7 +80,7 @@
         "constant.character"
       ],
       "settings": {
-        "foreground": "oklch(75% 0.112 65)"
+        "foreground": "#df9f5e"
       }
     },
     {
@@ -88,7 +88,7 @@
         "support.constant"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.103 50)"
+        "foreground": "#df976f"
       }
     },
     {
@@ -97,7 +97,7 @@
         "storage"
       ],
       "settings": {
-        "foreground": "oklch(71% 0.110 20)"
+        "foreground": "#de8585"
       }
     },
     {
@@ -108,7 +108,7 @@
         "support.constant"
       ],
       "settings": {
-        "foreground": "oklch(71% 0.110 20)"
+        "foreground": "#de8585"
       }
     },
     {
@@ -116,7 +116,7 @@
         "keyword.operator"
       ],
       "settings": {
-        "foreground": "oklch(64% 0.012 70)"
+        "foreground": "#918b84"
       }
     },
     {
@@ -124,7 +124,7 @@
         "keyword.operator.access"
       ],
       "settings": {
-        "foreground": "oklch(64% 0.012 70)"
+        "foreground": "#918b84"
       }
     },
     {
@@ -135,7 +135,7 @@
         "keyword.operator.wordlike"
       ],
       "settings": {
-        "foreground": "oklch(71% 0.110 20)"
+        "foreground": "#de8585"
       }
     },
     {
@@ -143,7 +143,7 @@
         "keyword.other.unit"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.103 50)"
+        "foreground": "#df976f"
       }
     },
     {
@@ -152,7 +152,7 @@
         "string.unquoted"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -162,7 +162,7 @@
         "meta.delimiter"
       ],
       "settings": {
-        "foreground": "oklch(64% 0.012 70)"
+        "foreground": "#918b84"
       }
     },
     {
@@ -170,7 +170,7 @@
         "punctuation"
       ],
       "settings": {
-        "foreground": "oklch(64% 0.012 70)"
+        "foreground": "#918b84"
       }
     },
     {
@@ -178,7 +178,7 @@
         "punctuation.special"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.104 37)"
+        "foreground": "#e4937c"
       }
     },
     {
@@ -186,7 +186,7 @@
         "punctuation.definition.string"
       ],
       "settings": {
-        "foreground": "oklch(75% 0.112 65)"
+        "foreground": "#df9f5e"
       }
     },
     {
@@ -194,7 +194,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "oklch(57% 0.016 68)"
+        "foreground": "#7e766e"
       }
     },
     {
@@ -202,7 +202,7 @@
         "meta.attribute"
       ],
       "settings": {
-        "foreground": "oklch(64% 0.012 70)"
+        "foreground": "#918b84"
       }
     },
     {
@@ -210,7 +210,7 @@
         "variable"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -218,7 +218,7 @@
         "variable.parameter"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -226,7 +226,7 @@
         "variable.constant"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.103 50)"
+        "foreground": "#df976f"
       }
     },
     {
@@ -234,7 +234,7 @@
         "variable.function"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.016 190)"
+        "foreground": "#a0aead"
       }
     },
     {
@@ -242,7 +242,7 @@
         "variable.language"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -251,7 +251,7 @@
         "variable.other.property"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -259,7 +259,7 @@
         "entity.name.function"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.016 190)"
+        "foreground": "#a0aead"
       }
     },
     {
@@ -267,7 +267,7 @@
         "entity.name.function.macro"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -275,7 +275,7 @@
         "entity.name.type"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -283,7 +283,7 @@
         "entity.name.type.numeric"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -291,7 +291,7 @@
         "entity.name.type.builtin"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -299,7 +299,7 @@
         "entity.name.type.lifetime"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.025 335)"
+        "foreground": "#b5a5b1"
       }
     },
     {
@@ -307,7 +307,7 @@
         "entity.name.class"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -316,7 +316,7 @@
         "entity.name.module"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -324,7 +324,7 @@
         "entity.name.tag"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.052 176)"
+        "foreground": "#88b6a9"
       }
     },
     {
@@ -332,7 +332,7 @@
         "entity.other.attribute"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -340,7 +340,7 @@
         "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -348,7 +348,7 @@
         "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -356,7 +356,7 @@
         "entity.name.class.lua"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -364,7 +364,7 @@
         "support.function"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.016 190)"
+        "foreground": "#a0aead"
       }
     },
     {
@@ -372,7 +372,7 @@
         "support.function.builtin.shell"
       ],
       "settings": {
-        "foreground": "oklch(71% 0.110 20)"
+        "foreground": "#de8585"
       }
     },
     {
@@ -380,7 +380,7 @@
         "meta.function-call.generic"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.016 190)"
+        "foreground": "#a0aead"
       }
     },
     {
@@ -388,7 +388,7 @@
         "entity.name.section"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -396,7 +396,7 @@
         "entity.name.command"
       ],
       "settings": {
-        "foreground": "oklch(83% 0.014 70)"
+        "foreground": "#cdc6be"
       }
     },
     {
@@ -404,7 +404,7 @@
         "support.type"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -412,7 +412,7 @@
         "support.type.property-name"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.052 176)"
+        "foreground": "#88b6a9"
       }
     },
     {
@@ -421,7 +421,7 @@
         "support.module"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -429,7 +429,7 @@
         "markup.heading"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -437,7 +437,7 @@
         "markup.list"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.052 176)"
+        "foreground": "#88b6a9"
       }
     },
     {
@@ -445,7 +445,7 @@
         "markup.bold"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.101 29)",
+        "foreground": "#e39286",
         "fontStyle": "bold"
       }
     },
@@ -454,7 +454,7 @@
         "markup.italic"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.101 29)",
+        "foreground": "#e39286",
         "fontStyle": "italic"
       }
     },
@@ -471,7 +471,7 @@
         "markup.quote"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.104 37)"
+        "foreground": "#e4937c"
       }
     },
     {
@@ -479,7 +479,7 @@
         "markup.raw"
       ],
       "settings": {
-        "foreground": "oklch(75% 0.112 65)"
+        "foreground": "#df9f5e"
       }
     },
     {
@@ -487,7 +487,7 @@
         "markup.link.url"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.052 176)"
+        "foreground": "#88b6a9"
       }
     },
     {
@@ -495,7 +495,7 @@
         "markup.link.label"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.025 335)"
+        "foreground": "#b5a5b1"
       }
     },
     {
@@ -503,7 +503,7 @@
         "markup.link.text"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -511,7 +511,7 @@
         "markup.inserted.diff"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.052 176)"
+        "foreground": "#88b6a9"
       }
     },
     {
@@ -519,7 +519,7 @@
         "markup.deleted.diff"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.101 29)"
+        "foreground": "#e39286"
       }
     },
     {
@@ -527,7 +527,7 @@
         "markup.changed.diff"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.039 346)"
+        "foreground": "#bea1b0"
       }
     },
     {
@@ -535,7 +535,7 @@
         "invalid"
       ],
       "settings": {
-        "foreground": "oklch(74% 0.101 29)"
+        "foreground": "#e39286"
       }
     },
     {
@@ -543,7 +543,7 @@
         "invalid.deprecated"
       ],
       "settings": {
-        "foreground": "oklch(64% 0.012 70)",
+        "foreground": "#918b84",
         "fontStyle": "strikethrough"
       }
     }
