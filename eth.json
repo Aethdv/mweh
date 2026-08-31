@@ -1,0 +1,551 @@
+{
+  "name": "aethdv",
+  "type": "dark",
+  "colors": {
+    "editor.foreground": "oklch(83% 0.014 70)",
+    "editor.background": "oklch(16.5% 0.010 70)"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "oklch(57% 0.016 68)",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "comment.line.double-dash.documentation",
+        "comment.block.documentation",
+        "comment.line.double-slash.documentation",
+        "comment.line.documentation"
+      ],
+      "settings": {
+        "foreground": "oklch(64% 0.012 70)"
+      }
+    },
+    {
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "oklch(75% 0.112 65)"
+      }
+    },
+    {
+      "scope": [
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.104 37)"
+      }
+    },
+    {
+      "scope": [
+        "string.special"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.052 176)"
+      }
+    },
+    {
+      "scope": [
+        "string.special.symbol"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.101 29)"
+      }
+    },
+    {
+      "scope": [
+        "constant.character.escape",
+        "string.escape"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.104 37)"
+      }
+    },
+    {
+      "scope": [
+        "constant"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.103 50)"
+      }
+    },
+    {
+      "scope": [
+        "constant.character"
+      ],
+      "settings": {
+        "foreground": "oklch(75% 0.112 65)"
+      }
+    },
+    {
+      "scope": [
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.103 50)"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "oklch(71% 0.110 20)"
+      }
+    },
+    {
+      "scope": [
+        "constant.other.caps",
+        "variable.other.constant",
+        "variable.constant",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "oklch(71% 0.110 20)"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "oklch(64% 0.012 70)"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.access"
+      ],
+      "settings": {
+        "foreground": "oklch(64% 0.012 70)"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.logical.lua",
+        "keyword.operator.logical.python",
+        "keyword.operator.word",
+        "keyword.operator.wordlike"
+      ],
+      "settings": {
+        "foreground": "oklch(71% 0.110 20)"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.unit"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.103 50)"
+      }
+    },
+    {
+      "scope": [
+        "string.unquoted.argument",
+        "string.unquoted"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "meta.tag",
+        "meta.brace",
+        "meta.delimiter"
+      ],
+      "settings": {
+        "foreground": "oklch(64% 0.012 70)"
+      }
+    },
+    {
+      "scope": [
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "oklch(64% 0.012 70)"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.special"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.104 37)"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "oklch(75% 0.112 65)"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "oklch(57% 0.016 68)"
+      }
+    },
+    {
+      "scope": [
+        "meta.attribute"
+      ],
+      "settings": {
+        "foreground": "oklch(64% 0.012 70)"
+      }
+    },
+    {
+      "scope": [
+        "variable"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "variable.constant"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.103 50)"
+      }
+    },
+    {
+      "scope": [
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.016 190)"
+      }
+    },
+    {
+      "scope": [
+        "variable.language"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.member",
+        "variable.other.property"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.016 190)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.macro"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.numeric"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.builtin"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.lifetime"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.025 335)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.class"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.namespace",
+        "entity.name.module"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.052 176)"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.inherited-class"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.class.lua"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.016 190)"
+      }
+    },
+    {
+      "scope": [
+        "support.function.builtin.shell"
+      ],
+      "settings": {
+        "foreground": "oklch(71% 0.110 20)"
+      }
+    },
+    {
+      "scope": [
+        "meta.function-call.generic"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.016 190)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.command"
+      ],
+      "settings": {
+        "foreground": "oklch(83% 0.014 70)"
+      }
+    },
+    {
+      "scope": [
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.052 176)"
+      }
+    },
+    {
+      "scope": [
+        "support.class",
+        "support.module"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "markup.list"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.052 176)"
+      }
+    },
+    {
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.101 29)",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.101 29)",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "markup.strikethrough"
+      ],
+      "settings": {
+        "fontStyle": "strikethrough"
+      }
+    },
+    {
+      "scope": [
+        "markup.quote"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.104 37)"
+      }
+    },
+    {
+      "scope": [
+        "markup.raw"
+      ],
+      "settings": {
+        "foreground": "oklch(75% 0.112 65)"
+      }
+    },
+    {
+      "scope": [
+        "markup.link.url"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.052 176)"
+      }
+    },
+    {
+      "scope": [
+        "markup.link.label"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.025 335)"
+      }
+    },
+    {
+      "scope": [
+        "markup.link.text"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "markup.inserted.diff"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.052 176)"
+      }
+    },
+    {
+      "scope": [
+        "markup.deleted.diff"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.101 29)"
+      }
+    },
+    {
+      "scope": [
+        "markup.changed.diff"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.039 346)"
+      }
+    },
+    {
+      "scope": [
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "oklch(74% 0.101 29)"
+      }
+    },
+    {
+      "scope": [
+        "invalid.deprecated"
+      ],
+      "settings": {
+        "foreground": "oklch(64% 0.012 70)",
+        "fontStyle": "strikethrough"
+      }
+    }
+  ]
+}
